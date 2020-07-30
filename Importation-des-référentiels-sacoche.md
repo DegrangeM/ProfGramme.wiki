@@ -19,3 +19,5 @@ Il est possible d'importer un référentiel sacoche dans ProfGramme.
 - Il ne vous reste plus qu'à sélectionner celui qui vous interesse !
 
     <img src="https://user-images.githubusercontent.com/53106394/88921469-e34e0c80-d26e-11ea-8a11-53f248ac6f78.png" height="500px" />
+
+_L'importation n'est pas permanante, il faudra l'effectuer de nouveau après chaque rechargement de la page_
