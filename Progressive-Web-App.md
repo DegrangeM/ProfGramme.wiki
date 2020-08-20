@@ -5,7 +5,7 @@ L'application est compatible Progressive Web App ce qui permet de "l'installer" 
 
 Cette technologie n'est pas compatible avec firefox.
 
-# Installation
+## Installation
 
 Il faut tout d'abord se rendre sur la version en ligne de l'application :
 
@@ -17,7 +17,7 @@ Après quelques instants, une icone (+) devrait apparaitre à la fin de la barre
 
 Il suffit de cliquer dessus puis de cliquer sur le bouton Installer.
 
-# Fonctionnement
+## Fonctionnement
 
 Une fois installée, l'application peut être désormais lancée indépendamment du navigateur, par exemple via la recherche du menu démarrer :
 
