@@ -19,7 +19,7 @@ Il suffit de cliquer dessus puis de cliquer sur le bouton Installer.
 
 # Fonctionnement
 
-Une fois installé, l'application peut être désormais lancée indépendamment du navigateur, par exemple via la recherche du menu démarré :
+Une fois installée, l'application peut être désormais lancée indépendamment du navigateur, par exemple via la recherche du menu démarré :
 
 ![image](https://user-images.githubusercontent.com/53106394/90710744-4dbb0100-e29f-11ea-873f-192ea4eb072a.png)
 
